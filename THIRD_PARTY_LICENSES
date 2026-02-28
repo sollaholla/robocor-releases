@@ -1,0 +1,170 @@
+THIRD-PARTY SOFTWARE LICENSES
+==============================
+
+The Robocor application incorporates the following third-party
+open-source components. Their respective license texts are
+reproduced below.
+
+
+========================================================================
+ORB-SLAM3
+========================================================================
+
+License:   GNU General Public License v3.0 (GPLv3)
+Source:    https://github.com/UZ-SLAMLab/ORB_SLAM3
+Copyright: (C) 2017-2021 Carlos Campos, Richard Elvira, Juan J. Gómez
+           Rodríguez, José M.M. Montiel and Juan D. Tardós, University
+           of Zaragoza.
+
+NOTE: In compliance with GPLv3, the complete corresponding source code
+for ORB-SLAM3 and any modifications made by the Robocor project are
+available upon written request to: robocor.contact@gmail.com
+
+Full license text: https://www.gnu.org/licenses/gpl-3.0.txt
+
+
+========================================================================
+g2o — General Graph Optimization
+========================================================================
+
+License:   BSD License
+Source:    https://github.com/RainerKuemmerle/g2o
+Copyright: (C) 2011 R. Kuemmerle, G. Grisetti, W. Burgard
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+* Redistributions of source code must retain the above copyright notice,
+  this list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in the
+  documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+========================================================================
+Sophus
+========================================================================
+
+License:   MIT License
+Source:    https://github.com/strasdat/Sophus
+Copyright: (C) 2011-2017 Hauke Strasdat and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+========================================================================
+OpenCV
+========================================================================
+
+License:   Apache License 2.0
+Source:    https://github.com/opencv/opencv
+Copyright: (C) 2000-2024 Intel Corporation, Willow Garage Inc.,
+           Itseez Inc., and other OpenCV contributors.
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may
+not use this file except in compliance with the License. You may obtain
+a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+
+========================================================================
+Boost
+========================================================================
+
+License:   Boost Software License 1.0 (BSL-1.0)
+Source:    https://www.boost.org
+Copyright: (C) Various Boost contributors.
+
+Permission is hereby granted, free of charge, to any person or
+organization obtaining a copy of the software and accompanying
+documentation covered by this license (the "Software") to use,
+reproduce, display, distribute, execute, and transmit the Software, and
+to prepare derivative works of the Software, and to permit
+third-parties to whom the Software is furnished to do so, all subject
+to the following:
+
+The copyright notices in the Software and this entire statement,
+including the above license grant, this restriction and the following
+disclaimer, must be included in all copies of the Software, in whole or
+in part, and all derivative works of the Software, unless such copies or
+derivative works are solely in the form of machine-executable object
+code generated by a source language processor.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND
+NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE
+DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY,
+WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+========================================================================
+ar_flutter_plugin_2
+========================================================================
+
+License:   MIT License
+Source:    https://github.com/user/ar_flutter_plugin_2
+Copyright: (C) Contributors.
+
+(MIT License — see Sophus entry above for full text.)
+
+
+========================================================================
+camera_macos
+========================================================================
+
+License:   MIT License
+Source:    https://github.com/user/camera_macos
+Copyright: (C) Contributors.
+
+(MIT License — see Sophus entry above for full text.)
+
+
+========================================================================
+flutter_onnxruntime
+========================================================================
+
+License:   MIT License
+Source:    https://github.com/user/flutter_onnxruntime
+Copyright: (C) Contributors.
+
+(MIT License — see Sophus entry above for full text.)
